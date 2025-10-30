@@ -1,0 +1,12 @@
+
+Битва: Arni [HP=100, DMG=25] vs Bob [HP=150, DMG=15]
+Arni атакує Bob, HP 100
+Bob атакує Arni, HP 85
+Arni атакує Bob, HP 75
+Bob атакує Arni, HP 70
+Arni атакує Bob, HP 50
+Bob атакує Arni, HP 55
+Arni атакує Bob, HP 25
+Bob атакує Arni, HP 40
+Arni атакує Bob, HP 0
+Переміг Arni
